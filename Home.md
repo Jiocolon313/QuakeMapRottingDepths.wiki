@@ -8,3 +8,4 @@ At the heart of the map, two sewage channels flow toward the center, acting as b
 
 Table of Contents:
 
+* [Metrics](https://github.com/Jiocolon313/QuakeMapRottingDepths/wiki/Metrics)
