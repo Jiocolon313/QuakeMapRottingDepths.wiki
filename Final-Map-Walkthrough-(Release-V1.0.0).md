@@ -1,0 +1,1 @@
+The map has reached completion and is available on the release section of the Github wiki page! Below I have included a variety of screenshots of the level from both the in-engine editor and the compiled map, as well as a short 5 minute walkthrough video of the map.
